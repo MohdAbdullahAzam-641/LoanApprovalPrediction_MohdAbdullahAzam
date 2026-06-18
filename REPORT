@@ -1,0 +1,30 @@
+DETAILED PROJECT REPORT
+LOAN STATUS PREDICTION USING MACHINE LEARNING 
+1. Introduction In the financial industry, determining whether a loan should be approved is a critical task. This project develops a machine learning system to automate the process of loan eligibility prediction by analyzing various applicant details.
+2. Problem Statement To build a classification model that predicts the "Loan_Status" (Approved/Rejected) of a customer based on their demographic and financial profile.
+3. Objectives * Load and preprocess the loan dataset.
+Handle missing values and perform data cleaning.
+Convert categorical labels into numerical data.
+Train a Support Vector Machine (SVM) classifier.
+Evaluate the model using accuracy scores on training and test data.
+4. Dataset Description The dataset contains 614 records with 13 features:
+Loan_ID: Unique identifier for each loan.
+Demographics: Gender, Married, Dependents, Education, Self_Employed.
+Financials: ApplicantIncome, CoapplicantIncome, LoanAmount, Loan_Amount_Term, Credit_History.
+Property_Area: Urban, Semiurban, or Rural.
+Target (Loan_Status): Y (Yes/Approved) or N (No/Rejected).
+5. Methodology * Step 1: Load data using Pandas and inspect missing values.
+Step 2: Drop rows with missing values to ensure data integrity.
+Step 3: Use Label Encoding to convert categorical columns (e.g., Education, Married) to numerical values.
+Step 4: Perform data visualization using Seaborn to understand relationships (e.g., Education vs Loan Status).
+Step 5: Split the dataset into features (X) and target (Y).
+Step 6: Split into training and test sets and train the SVM model with a linear kernel.
+6. Tools and Technologies Used * Python
+Pandas & NumPy
+Seaborn
+Scikit-learn (SVM, train_test_split, accuracy_score)
+7. Implementation The project utilizes a Support Vector Machine (SVM) algorithm, which is effective for classification in high-dimensional spaces. The model learns the decision boundary between loan approval and rejection based on historical applicant data.
+8. Results * The model achieved a Training Accuracy of approximately 79.86%.
+The system can successfully classify new applicant data into approved or rejected status based on the learned patterns.
+9. Conclusion The SVM-based approach provides a robust framework for automating loan approvals. By focusing on key features like Credit History and Education, the model can assist financial institutions in making faster and more consistent decisions.
+
